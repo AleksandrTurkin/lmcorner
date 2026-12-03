@@ -1,6 +1,6 @@
 {{ $term := .Get 0 }}
 {{ $lang := .Page.Language.Lang }}
-{{ $data := index .Site.Data $lang }}
+{{ $data := index hugo.Data $lang }}
 {{ $found := false }}
 
 {{ range $data.glossary }}

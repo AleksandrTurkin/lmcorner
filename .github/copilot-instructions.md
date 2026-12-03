@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-- Framework: Hugo version v0.150.1.
+- Framework: Hugo Extended v0.171.0.
 - Theme: PaperMod, with custom overrides in `layouts/` and `assets/css/extended/custom.css`.
 - English content is the primary language and lives at `content/en`.
 - Russian content lives at `content/ru`.

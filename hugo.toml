@@ -8,8 +8,8 @@ defaultContentLanguageInSubdir = false # Keeps English at the root (/)
 
 [languages]
     [languages.en]
-        languageCode = 'en-us'
-        languageName = 'English'
+        locale = 'en-us'
+        label = 'English'
         contentDir = 'content/en'
         weight = 1
         title = 'The .NET + LM Sandbox'
@@ -33,8 +33,8 @@ defaultContentLanguageInSubdir = false # Keeps English at the root (/)
                 weight = 30
 
     [languages.ru]
-        languageCode = 'ru-ru'
-        languageName = 'Русский'
+        locale = 'ru-ru'
+        label = 'Русский'
         contentDir = 'content/ru'
         weight = 2
         title = '.NET + Нейросети Песочница'

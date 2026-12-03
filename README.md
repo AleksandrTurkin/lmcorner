@@ -4,7 +4,7 @@ Source code for https://lmcorner.net, a bilingual Hugo blog (English + Russian) 
 
 ## Tech Stack
 
-- Hugo (extended recommended)
+- Hugo Extended v0.171.0
 - Theme: PaperMod
 - Custom styling in `assets/css/extended/custom.css`
 - Multilingual content: English at root (`/`), Russian under `/ru`
@@ -22,7 +22,7 @@ Source code for https://lmcorner.net, a bilingual Hugo blog (English + Russian) 
 
 ## Prerequisites
 
-1. Install Hugo Extended (latest stable).
+1. Install Hugo Extended v0.171.0 to match GitHub Pages.
 2. Verify installation:
 
 ```powershell
